@@ -9,3 +9,6 @@ Make A new folder for the images in assets/artwork. The folder should be the nex
 
 ## Videos
 Find the video on YouTube, click the share and then embed buttons, and copy the embed link out of the iframe code. Then paste that link into the videos variable in main.js.
+
+## Note:
+When Adding New Content Version Should Not be Changed
