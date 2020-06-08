@@ -1,1 +1,1 @@
-Welcome to the corona-media.github.io wiki!
+Welcome to the Covid Kids wiki! 
