@@ -1,1 +1,1 @@
-Welcome to the Covid Kids wiki! 
+Welcome to the Covid Kids wiki! This will be used for info and specifics about programming the site
