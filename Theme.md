@@ -8,4 +8,4 @@ Titles: Bebas Neue Bold
 Any Other Text: Sans Serif  
 
 ## General Feel
-We are going for minimalistic and easy to use.
+We are going for simple and easy to use.
